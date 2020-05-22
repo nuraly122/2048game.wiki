@@ -1,0 +1,37 @@
+** GAME 2048 
+[[https://drive.google.com/file/d/1Og1geweqiFvNoJrNe05eprX4GRrCUvJ1/view?usp=sharing]]
+
+*** Basic information:
+1.Creating a game for the final exam of Java programming language project.
+
+2.The goal of the project is: to create a program that includes a graphical user interface,
+files such as a database, work with calendars, including work with projects as well as Try-Catch.
+
+3.The objective of the project is: to combine all the necessary proposals and solve the tasks.
+
+4.Expected outcomes: 1)Good emotions 2)High marks.
+
+5.Proposed activities:Update our codes and make a good presentation.
+
+6.Estimated budget:Minimal even,free.
+
+7.Proposed partners:Nobody(Me)
+
+8.Contact person: 
+
+                Name:Nuraly Kenzhebekov
+
+                Email:nuraly.kenzhebekov@iaau.edu.kg
+                
+                number:+996755049049
+                
+
+*** Management instruction:
+
+
+
+
+
+
+
+
